@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["ErdosGallaiChallenge.erdos_gallai"],
+  "definition_names": ["ErdosGallaiChallenge.HasPathOn"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}
